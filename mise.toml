@@ -6,7 +6,7 @@ go = "1.27.5"
 golangci-lint = "2.16.0"
 goreleaser = "2.20.6"
 node = "26"
-prek = "0.6.1"
+prek = "0.6.2"
 s5cmd = "2.3.0"
 task = "3.55.0"
 
